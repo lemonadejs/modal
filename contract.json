@@ -1,0 +1,134 @@
+{
+    "name": "modal",
+    "props": {
+        "title": {
+            "type": "string",
+            "default": ""
+        },
+        "width": {
+            "type": "number",
+            "default": 0
+        },
+        "height": {
+            "type": "number",
+            "default": 0
+        },
+        "top": {
+            "type": "number",
+            "default": 0
+        },
+        "left": {
+            "type": "number",
+            "default": 0
+        },
+        "position": {
+            "type": "string",
+            "default": ""
+        },
+        "backdrop": {
+            "type": "boolean",
+            "default": false
+        },
+        "closable": {
+            "type": "boolean",
+            "default": false
+        },
+        "draggable": {
+            "type": "boolean",
+            "default": false
+        },
+        "resizable": {
+            "type": "boolean",
+            "default": false
+        },
+        "minimizable": {
+            "type": "boolean",
+            "default": false
+        },
+        "minimized": {
+            "type": "boolean",
+            "default": false
+        },
+        "fullscreen": {
+            "type": "boolean",
+            "default": false
+        },
+        "header": {
+            "type": "boolean",
+            "default": true
+        },
+        "role": {
+            "type": "string",
+            "default": ""
+        },
+        "label": {
+            "type": "string",
+            "default": ""
+        },
+        "describedby": {
+            "type": "string",
+            "default": ""
+        },
+        "autoclose": {
+            "type": "boolean",
+            "default": false
+        },
+        "autoadjust": {
+            "type": "boolean",
+            "default": false
+        },
+        "flip": {
+            "type": "number",
+            "default": 0
+        },
+        "icon": {
+            "type": "string",
+            "default": ""
+        },
+        "radius": {
+            "type": "boolean",
+            "default": true
+        },
+        "focus": {
+            "type": "boolean",
+            "default": true
+        },
+        "outline": {
+            "type": "boolean",
+            "default": false
+        },
+        "overflow": {
+            "type": "boolean",
+            "default": false
+        },
+        "responsive": {
+            "type": "boolean",
+            "default": true
+        },
+        "layers": {
+            "type": "boolean",
+            "default": false
+        },
+        "url": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "bind": {
+        "type": "boolean"
+    },
+    "events": [
+        "onopen",
+        "onclose",
+        "onmove",
+        "onresize"
+    ],
+    "api": [
+        "open",
+        "close",
+        "toggle",
+        "front",
+        "back",
+        "adjust"
+    ]
+}

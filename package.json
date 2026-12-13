@@ -1,25 +1,67 @@
 {
-  "name": "modal-lemonade",
-  "version": "0.0.0",
-  "private": true,
-  "dependencies": {
-    "@lemonadejs/tabs": "^1.0.0",
-    "@lemonadejs/modal": "^2.0.2",
-    "lemonadejs": "^3.3.1"
-  },
-  "scripts": {
-    "build": "npx webpack --mode=production --config webpack.config.js",
-    "start": "npx webpack serve --history-api-fallback --mode=development"
-  },
-  "devDependencies": {
-    "copy-webpack-plugin": "^11.0.0",
-    "css-loader": "^6.7.3",
-    "html-replace-webpack-plugin": "^2.6.0",
-    "html-webpack-plugin": "^5.5.0",
-    "mini-css-extract-plugin": "^2.7.2",
-    "style-loader": "^3.3.1",
-    "webpack": "5.87.0",
-    "webpack-cli": "^5.0.1",
-    "webpack-dev-server": "^4.11.1"
-  }
+    "name": "@lemonadejs/modal",
+    "version": "6.0.0",
+    "description": "LemonadeJS modal block — contract-verified, framework-agnostic.",
+    "license": "MIT",
+    "homepage": "https://lemonadejs.com/docs/plugins/modal/",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lemonadejs/modal.git"
+    },
+    "bugs": {
+        "url": "https://github.com/lemonadejs/modal/issues"
+    },
+    "keywords": [
+        "modal",
+        "dialog",
+        "popup",
+        "focus-trap",
+        "accessible",
+        "lemonadejs",
+        "web-components"
+    ],
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js"
+        },
+        "./style.css": "./dist/style.css",
+        "./contract.json": "./contract.json"
+    },
+    "sideEffects": [
+        "**/*.css"
+    ],
+    "files": [
+        "dist",
+        "contract.json",
+        "verify.json"
+    ],
+    "scripts": {
+        "build": "node scripts/build.js && node scripts/docs.js",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "typecheck": "tsc --noEmit",
+        "dev": "node scripts/dev.js",
+        "docs": "node scripts/docs.js",
+        "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    },
+    "peerDependencies": {
+        "lemonadejs": "^6.0.0"
+    },
+    "devDependencies": {
+        "@lemonadejs/switch": "^6.0.0-beta.0",
+        "@types/node": "^26.1.0",
+        "esbuild": "^0.24.0",
+        "jsdom": "^22.0.0",
+        "lemonadejs": "^6.0.1",
+        "typescript": "^5.6.0",
+        "vitest": "^2.1.0"
+    },
+    "publishConfig": {
+        "tag": "next"
+    }
 }
